@@ -1,0 +1,63 @@
+body {
+    font-family: garamond, sans-serif;
+    background-color: #fff8e7;
+    color: #333;
+}
+
+#top-header {
+    text-align: center;
+    background-color: brown;
+    color: white;
+    padding: 10px;
+}
+
+.brand-name {
+    font-size: 32px;
+}
+
+.brand-slogan {
+    font-style: italic;
+}
+
+#menu-content {
+    width: 80%;
+    margin: auto;
+}
+
+.food-category {
+    background-color: white;
+    padding: 8px;
+    margin: 10px 0;
+    border: 1px solid brown;
+}
+
+.food-category h2 {
+    color: brown;
+}
+
+.dish-name {
+    color: darkblue;
+    font-size: 18px;
+}
+
+.dish-name:hover {
+    color: red;
+}
+
+#special-offer {
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    padding: 8px;
+}
+
+#bottom-footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 8px;
+}
+
+#bottom-footer p {
+    font-size: 14px;
+}
